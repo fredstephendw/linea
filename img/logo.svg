@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Linea logo">
+  <!-- Linea: three rounded tiles and a circle. The shape never changes; one shape is lit for each system. -->
+  <rect x="0" y="0" width="30" height="30" rx="7" fill="#5B2A86"/><rect x="34" y="0" width="30" height="30" rx="7" fill="#F2C14E"/><rect x="0" y="34" width="30" height="30" rx="7" fill="#CDB4E8"/><circle cx="49" cy="49" r="15" fill="#5B2A86"/>
+</svg>
