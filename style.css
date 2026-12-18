@@ -389,3 +389,7 @@ h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; letter-spacing
 }
 @media (max-width: 1020px) { .feats.three { grid-template-columns: 1fr 1fr; } .runs { grid-template-columns: 1fr; gap: 50px; } .runs-phone { max-width: 250px; margin-inline: auto !important; } }
 @media (max-width: 760px) { .feats.three { grid-template-columns: 1fr; } }
+
+/* ---------- partners ---------- */
+.partners { background: var(--night-2); }
+.partners .case-more { margin-top: 60px; }
