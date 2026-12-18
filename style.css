@@ -351,3 +351,41 @@ h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; letter-spacing
 .values .gold { background: var(--gold); color: var(--ink); box-shadow: none; }
 @media (max-width: 760px) { .family { grid-template-columns: 1fr; } }
 .approach .sub, .case.light .sub { color: var(--muted-dark); }
+
+/* Link from the ERP case study to What it does */
+.case-more { margin: 32px 0 0; }
+.case.light .btn-line { border-color: var(--purple); color: var(--purple); }
+.case.light .btn-line:hover { background: var(--purple); color: #fff; }
+
+/* ---------- Linea ERP: what it does, screens, how it runs, security, questions ---------- */
+.feats.three { grid-template-columns: repeat(3, 1fr); }
+.shot-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+.shot-tabs button { font: 500 .92rem var(--sans); color: var(--muted); background: none; border: 1px solid var(--line);
+  border-radius: 999px; padding: 11px 22px; cursor: pointer; transition: color .25s, background .25s, border-color .25s; }
+.shot-tabs button:hover { color: var(--text); border-color: var(--gold); }
+.shot-tabs button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--night); }
+.shots img[hidden] { display: none; }
+.runs { display: grid; grid-template-columns: 1fr 270px; gap: 70px; align-items: start; }
+.runs-phone img { border-radius: 28px !important; border: 7px solid #050607; }
+.faq { max-width: 860px; border-top: 1px solid var(--line-dark); }
+.faq details { border-bottom: 1px solid var(--line-dark); }
+.faq summary { display: flex; justify-content: space-between; gap: 20px; padding: 24px 0; cursor: pointer; list-style: none;
+  font-family: var(--serif); font-size: 1.3rem; font-weight: 500; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--purple); font-size: 1.6rem; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq summary:hover { color: var(--purple); }
+.faq p { margin: 0; padding: 0 40px 26px 0; color: var(--muted-dark); }
+@media (min-width: 1241px) { .nav-links { gap: 24px; } .nav-links a { white-space: nowrap; } }
+@media (max-width: 1240px) {          /* the menu is long: the menu button takes over earlier */
+  .nav-toggle { display: block; }
+  .nav-links { position: fixed; inset: 76px 0 auto; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100vh - 76px);
+    overflow-y: auto; background: rgba(26, 15, 41, .97); border-bottom: 1px solid var(--line); padding: 10px 24px 26px;
+    transform: translateY(-12px); opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .3s, transform .4s var(--ease), visibility .3s; }
+  .nav.open { background: rgba(26, 15, 41, .97); }
+  .nav.open .nav-links { opacity: 1; transform: none; pointer-events: auto; visibility: visible; }
+  .nav-links a { padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+  .nav-links .nav-cta { margin-top: 18px; text-align: center; border-bottom: 1px solid rgba(242, 193, 78, .5); }
+}
+@media (max-width: 1020px) { .feats.three { grid-template-columns: 1fr 1fr; } .runs { grid-template-columns: 1fr; gap: 50px; } .runs-phone { max-width: 250px; margin-inline: auto !important; } }
+@media (max-width: 760px) { .feats.three { grid-template-columns: 1fr; } }
